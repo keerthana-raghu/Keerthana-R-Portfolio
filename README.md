@@ -1,5 +1,8 @@
 # 🎯 Keerthana R | Aspiring Data Analyst Portfolio
 
+> **Last verified:** 2026-11-29 23:05:58 IST (UTC+05:30)
+> **Verification status:** Final local-only — required main-folder checks pass; real screen-reader testing was not performed; live post-deploy verification is pending.
+
 > **Turning raw data into clear insights for better decisions**
 
 Personal portfolio for **Keerthana R**, an aspiring data analyst. One page, no frameworks, no build tools, just clean HTML, CSS and vanilla JavaScript.
@@ -68,7 +71,7 @@ Keerthana-R-Portfolio/
 | 🛠️ Tools & Tech | Carousel of 9 tools: Python, SQL, Power BI, Excel, Data Visualisation, Data Cleaning, Data Analysis, MySQL, Git and VS Code |
 | 📁 Projects | Interactive Chocolate Sales Dashboard (Power BI) |
 | 💼 Experience | Data Visualization Intern, Cognifyz Technologies (Feb-Mar 2026) |
-| 📜 Certifications | 9 credentials, each linked to its issuer's verification page |
+| 📜 Certifications | 9 credentials, each linked to a public credential/evidence page |
 | 🎓 Education | B.E. 2023-27, Pre-University 2023, SSLC 2021 |
 | 📮 Contact | Email, LinkedIn, GitHub |
 
@@ -94,7 +97,7 @@ Keerthana-R-Portfolio/
 - **Semantic landmarks**: `<nav>`, `<main>`, labelled `<section>`s, `<footer>`
 - **ARIA** roles/labels and `aria-expanded` on the hamburger
 - **Focus trap** inside the mobile drawer; `Escape` closes it
-- **`prefers-reduced-motion`** kills every animation and auto-scroll
+- **`prefers-reduced-motion`** disables carousel autoplay, the desktop typing effect, and CSS animation; JavaScript KPI counters and smooth scrolling may still animate
 - **`<noscript>`** fallbacks for carousels and email
 - **`.sr-only`** spans for screen readers where visual context needs text
 
@@ -149,7 +152,7 @@ Keerthana-R-Portfolio/
 
 ---
 
-## 📄 License
+## © Copyright
 
 © 2026 Keerthana R. All rights reserved.
 
