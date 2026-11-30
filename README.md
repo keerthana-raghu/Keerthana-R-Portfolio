@@ -1,11 +1,11 @@
 # 🎯 Keerthana R | Aspiring Data Analyst Portfolio
 
-> **Last verified:** 2026-11-29 23:05:58 IST (UTC+05:30)
-> **Verification status:** Final local-only — required main-folder checks pass; real screen-reader testing was not performed; live post-deploy verification is pending.
+> **Last verified:** 2026-11-30 14:47 IST (UTC+05:30)
+> **Verification status:** Live deployment `84f4142` was verified on 2026-11-29, with four post-deploy Lighthouse passes. On 2026-11-30, the README and Vercel security-header configuration were updated. The headers are configured for the next deployment. Real screen-reader testing was not performed.
 
 > **Turning raw data into clear insights for better decisions**
 
-Personal portfolio for **Keerthana R**, an aspiring data analyst. One page, no frameworks, no build tools, just clean HTML, CSS and vanilla JavaScript.
+Personal portfolio for **Keerthana R**, an aspiring data analyst. The site uses one HTML page with CSS and vanilla JavaScript. It has no frameworks or build step.
 
 🔗 **Live site:** [keerthana-raghu.vercel.app](https://keerthana-raghu.vercel.app/)
 
@@ -14,14 +14,14 @@ Personal portfolio for **Keerthana R**, an aspiring data analyst. One page, no f
 ## ✨ Features
 
 - 📱 **Fully responsive** across mobile, tablet, laptop and 4K screens
-- 🎨 **Report-canvas design**: one rose accent, quiet hairlines, Power BI-flavoured KPI numbers, no noise
-- 🎞️ **Infinite-scroll carousels** for certifications and tools (auto-scrolling, pause on hover and touch)
+- 🎨 **Report-canvas design**: one rose accent, thin divider lines, and KPI numbers styled after Power BI reports
+- 🎞️ **Infinite-scroll carousels** for certifications and tools. They pause on hover, touch, and when off-screen. The owner chose not to add a visible Pause/Play control.
 - 🖱️ **Scroll-spy nav** highlights the section you are on; skips Tools & Tech, keeps Skills highlighted
-- ♿ **Accessibility-first**: skip-to-content link, keyboard focus trap in the mobile drawer, `prefers-reduced-motion` support
+- ♿ **Accessibility features**: skip-to-content link, keyboard focus trap in the mobile drawer, `prefers-reduced-motion` support; known limitations are documented below
 - 🔍 **SEO-optimised**: Open Graph + Twitter cards, 4 JSON-LD blocks, canonical + hreflang, sitemap with image entries, robots.txt
 - 🛡️ **CSP meta tag in HTML**, Font Awesome stylesheet pinned with a SHA-512 SRI hash
-- 🕵️ **Zero analytics**, no trackers; email kept as base64 so dumb scrapers skip it (not encryption, just a filter)
-- ⌨️ **Keyboard friendly**: visible focus rings, Escape closes the drawer, Tab order respects hidden mobile menu
+- 🕵️ **Zero analytics**, no trackers
+- ⌨️ **Keyboard support**: Escape closes the drawer, and the hidden mobile menu stays out of the Tab order. The skip-link focus ring and initial drawer focus still need work.
 - 🎁 **Back-to-top button** appears after 500px of scrolling
 
 ---
@@ -97,6 +97,7 @@ Keerthana-R-Portfolio/
 - **Semantic landmarks**: `<nav>`, `<main>`, labelled `<section>`s, `<footer>`
 - **ARIA** roles/labels and `aria-expanded` on the hamburger
 - **Focus trap** inside the mobile drawer; `Escape` closes it
+- **Owner decisions (2026-11-30):** The carousel dots stay compact, and their active state is visual only. The owner chose not to add a visible Pause/Play control. Carousels pause on hover, touch, and when off-screen.
 - **`prefers-reduced-motion`** disables carousel autoplay, the desktop typing effect, and CSS animation; JavaScript KPI counters and smooth scrolling may still animate
 - **`<noscript>`** fallbacks for carousels and email
 - **`.sr-only`** spans for screen readers where visual context needs text
@@ -116,8 +117,8 @@ Keerthana-R-Portfolio/
 - **CSP** in a `<meta>` tag (scripts, styles, fonts, images locked down)
 - **SRI hash** on the Font Awesome stylesheet
 - **No trackers**, no analytics
-- Email encoded in base64 (stops dumb scrapers, not determined ones , it is not encryption)
-- Follow-up: HTTP security headers (HSTS, X-Content-Type-Options, Referrer-Policy) at the Vercel layer. They cannot be set from HTML
+- Email is encoded in base64. This stops simple scrapers, but it is not encryption and does not stop determined ones.
+- **Vercel response headers:** `vercel.json` configures `X-Content-Type-Options`, `Referrer-Policy`, and `Permissions-Policy`. Live header verification follows deployment. Vercel already provides HSTS. These headers cannot be set from HTML.
 
 ---
 
@@ -145,7 +146,7 @@ Keerthana-R-Portfolio/
 
 ## 👤 About
 
-**Keerthana R** , Aspiring Data Analyst with solid grounding in handling data, building visualizations, and solving problems. Skilled in Python, Pandas, SQL, Excel, and Power BI.
+**Keerthana R** is an aspiring data analyst with a foundation in handling data, building visualizations, and solving problems. They work with Python, Pandas, SQL, Excel, and Power BI.
 
 - 🔗 **LinkedIn**: [Keerthanar R](https://www.linkedin.com/in/keerthana-raghu/)
 - 🔗 **GitHub**: [Keerthana R](https://github.com/keerthana-raghu)
