@@ -1,7 +1,7 @@
 # 🎯 Keerthana R | Aspiring Data Analyst Portfolio
 
-> **Last verified:** 2026-11-30 14:47 IST (UTC+05:30)
-> **Verification status:** Live deployment `84f4142` was verified on 2026-11-29, with four post-deploy Lighthouse passes. On 2026-11-30, the README and Vercel security-header configuration were updated. The headers are configured for the next deployment. Real screen-reader testing was not performed.
+> **Last verified:** 2026-12-05 (independent audit)
+> **Verification status:** Live deployment `930db8d` is current. The three Vercel security headers and HSTS were verified live, and live/local file hashes match. Six Lighthouse reports are recorded in `docs/verify/lh/2026-11-30/`. Real screen-reader testing was not performed.
 
 > **Turning raw data into clear insights for better decisions**
 
@@ -118,7 +118,7 @@ Keerthana-R-Portfolio/
 - **SRI hash** on the Font Awesome stylesheet
 - **No trackers**, no analytics
 - Email is encoded in base64. This stops simple scrapers, but it is not encryption and does not stop determined ones.
-- **Vercel response headers:** `vercel.json` configures `X-Content-Type-Options`, `Referrer-Policy`, and `Permissions-Policy`. Live header verification follows deployment. Vercel already provides HSTS. These headers cannot be set from HTML.
+- **Vercel response headers:** `vercel.json` configures `X-Content-Type-Options`, `Referrer-Policy`, and `Permissions-Policy`. All three are verified live, and Vercel also provides HSTS. These headers cannot be set from HTML.
 
 ---
 
