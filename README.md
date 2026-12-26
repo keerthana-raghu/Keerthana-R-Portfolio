@@ -18,7 +18,7 @@ Personal portfolio for **Keerthana R**, an aspiring data analyst. The site uses 
 - 🎞️ **Infinite-scroll carousels** for certifications and tools. They pause on hover, touch, and when off-screen. The owner chose not to add a visible Pause/Play control.
 - 🖱️ **Scroll-spy nav** highlights the section you are on; skips Tools & Tech, keeps Skills highlighted
 - ♿ **Accessibility features**: skip-to-content link, keyboard focus trap in the mobile drawer, `prefers-reduced-motion` support; known limitations are documented below
-- 🔍 **SEO-optimised**: Open Graph + Twitter cards, 4 JSON-LD blocks, canonical + hreflang, sitemap with image entries, robots.txt
+- 🔍 **SEO-optimised**: Open Graph + Twitter cards, 3 JSON-LD blocks, canonical + hreflang, sitemap with image entries, robots.txt
 - 🛡️ **CSP meta tag in HTML**, Font Awesome stylesheet pinned with a SHA-512 SRI hash
 - 🕵️ **Zero analytics**, no trackers
 - ⌨️ **Keyboard support**: Escape closes the drawer, and the hidden mobile menu stays out of the Tab order. The skip-link focus ring and initial drawer focus still need work.
@@ -107,7 +107,7 @@ Keerthana-R-Portfolio/
 ## 🔍 SEO
 
 - **Open Graph + Twitter cards** (preview.webp 1200×630)
-- **4 JSON-LD blocks**: Person, WebSite, Organization, WebPage
+- **3 JSON-LD blocks**: Person, WebSite, ProfilePage
 - **Canonical + hreflang** (`en`, `x-default`)
 - **sitemap.xml** with image entries; robots.txt allows all
 - **Lazy-loading** on the project screenshot; hero image preloaded `fetchpriority="high"`
